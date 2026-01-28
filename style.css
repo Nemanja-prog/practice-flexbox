@@ -1,0 +1,74 @@
+@import url('https: //fonts.googleapis.com');
+body{
+    font-family: "Roboto";
+}
+.section1{
+    background-color: #1F2937;
+}
+
+.section1 h2{
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+.section1 a{
+    font-size: 18px;
+    color: #E5E7EB;
+    text-decoration: none;
+}
+.section1 h1{
+    font-size: 24px;
+    color: #F9FAF8;
+}
+.section1 p{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+.navbar{ 
+    display: flex;
+    justify-content: space-around;
+    gap: 32px;
+}
+.section1_1{
+    display:flex;
+    justify-content: space-around;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.blocks{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.section3{
+    background-color: #E5E7EB;
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2937;
+    display: flex;
+    justify-content: center;
+}
+
+.subtitle button {
+    background-color: #3882F6;
+}
+
+.mainsec{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.section4{
+    background-color: #3882F6;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-evenly;
+}
+.section4 .sec4butt{
+    background-color: #3882F6;
+    color: #E5E7EB;
+    border: 2px solid #E5E7EB;
+}
